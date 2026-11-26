@@ -101,7 +101,7 @@ namespace Sakan.Controllers.Host
 
         //    try
         //    {
-        //        var apiKey = "private_YQihV2s3/ZSsza1cLL2B+9TI9Mk=";
+        //        var apiKey = "***REMOVED - rotate***";
         //        var publicKey = "public_2YywJbTJN/tanZ7CP3XsCz+Loec=";
 
         //        using var stream = file.OpenReadStream();
